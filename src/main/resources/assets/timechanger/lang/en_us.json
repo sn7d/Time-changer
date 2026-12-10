@@ -1,0 +1,47 @@
+{
+  "key.category.timechanger.main": "Time Changer",
+  "key.timechanger.open": "Open Time Changer",
+
+  "timechanger.screen.title": "Time Changer",
+  "timechanger.screen.subtitle": "Visual only: the server's time is unchanged",
+  "timechanger.screen.override": "Time override",
+  "timechanger.screen.override.tooltip": "When off, you see the server's real time and weather.",
+  "timechanger.screen.time": "Time: %s (%s)",
+  "timechanger.screen.freeze": "Freeze time",
+  "timechanger.screen.freeze.tooltip": "On: the sun and moon stay where you put them.\nOff: time keeps running at normal speed from the point you chose.",
+  "timechanger.screen.moon": "Moon",
+  "timechanger.screen.weather": "Weather",
+  "timechanger.screen.weather.tooltip": "Only changes what you see. Lightning bolts come from the server, so they won't appear.",
+
+  "timechanger.preset.sunrise": "Sunrise",
+  "timechanger.preset.day": "Day",
+  "timechanger.preset.noon": "Noon",
+  "timechanger.preset.sunset": "Sunset",
+  "timechanger.preset.night": "Night",
+  "timechanger.preset.midnight": "Midnight",
+
+  "timechanger.moon.0": "Full Moon",
+  "timechanger.moon.1": "Waning Gibbous",
+  "timechanger.moon.2": "Third Quarter",
+  "timechanger.moon.3": "Waning Crescent",
+  "timechanger.moon.4": "New Moon",
+  "timechanger.moon.5": "Waxing Crescent",
+  "timechanger.moon.6": "First Quarter",
+  "timechanger.moon.7": "Waxing Gibbous",
+
+  "timechanger.weather.server": "Server (no change)",
+  "timechanger.weather.clear": "Clear",
+  "timechanger.weather.rain": "Rain",
+  "timechanger.weather.thunder": "Thunder",
+
+  "timechanger.command.on": "Time override on.",
+  "timechanger.command.off": "Time override off: showing the server's time and weather.",
+  "timechanger.command.time": "Time set to %s (%s).",
+  "timechanger.command.freeze": "Freeze time: %s.",
+  "timechanger.command.moon": "Moon set to %s.",
+  "timechanger.command.weather": "Weather set to %s.",
+  "timechanger.command.reset": "Reset: override off, weather back to server.",
+  "timechanger.command.status": "Override: %s | Time: %s (%s) | Frozen: %s | Moon: %s | Weather: %s",
+  "timechanger.on": "on",
+  "timechanger.off": "off"
+}

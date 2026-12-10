@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.timechanger.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ClientClockManagerMixin",
+    "LevelWeatherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
