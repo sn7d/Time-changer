@@ -8,7 +8,7 @@ A client-side Fabric mod for **Minecraft 26.2** that changes the time of day, mo
 - Fabric Loader 0.20.1 or newer
 - Fabric API
 - Java 25
-- Optional: Mod Menu, for a config button in the mod list
+- Optional: Mod Menu 20.0.5 or newer for 26.2, for a config button in the mod list
 
 ## Features
 
@@ -58,4 +58,8 @@ The mod jar is written to `build/libs/`. Building needs Java 25.
 
 In 26.2 the day cycle is driven by world clocks and timelines: the sun angle, moon angle and phase, sky colour and sky light are all sampled from the client's clock tick count. The mod hooks `ClientClockManager.getTotalTicks` to report the chosen time for the current dimension's clock, and `Level.getRainLevel` / `getThunderLevel` on the client world for the weather.
 
-The two files under `src/main/java/com/terraformersmc/modmenu/api` are compile-only copies of Mod Menu's API interfaces, so the project builds without downloading Mod Menu. They are left out of the jar; Mod Menu supplies the real ones at runtime.
+Mod Menu support uses Mod Menu's own API (`com.terraformersmc:modmenu`, version set in `gradle.properties`). It is a compile-only dependency, so Mod Menu stays optional: without it the mod works the same, just without the button in the mod list.
+
+## License
+
+[MIT](LICENSE)

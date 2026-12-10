@@ -9,10 +9,24 @@ base {
 	archivesName = project.archives_base_name
 }
 
+repositories {
+	maven {
+		name = 'TerraformersMC'
+		url = 'https://maven.terraformersmc.com/releases/'
+		content {
+			includeGroup 'com.terraformersmc'
+		}
+	}
+}
+
 dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Optional: only needed to compile the Mod Menu config button. Also loaded in dev runs.
+	compileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+	localRuntime "com.terraformersmc:modmenu:${project.modmenu_version}"
 }
 
 processResources {
@@ -32,7 +46,8 @@ java {
 }
 
 jar {
-	// The Mod Menu interfaces under src/main/java/com/terraformersmc are compile-only
-	// copies; Mod Menu provides the real ones at runtime.
-	exclude 'com/terraformersmc/**'
+	inputs.property "archivesName", project.base.archivesName
+	from("LICENSE") {
+		rename { "${it}_${inputs.properties.archivesName}" }
+	}
 }

@@ -6,8 +6,11 @@
   "description": "Change the time of day, moon phase and weather you see. Client-side and visual only: works on any server and changes nothing for other players.",
   "authors": ["sn7d"],
   "contact": {
-    "sources": "https://github.com/sn7d/time-changer"
+    "sources": "https://github.com/sn7d/time-changer",
+    "issues": "https://github.com/sn7d/time-changer/issues"
   },
+  "license": "MIT",
+  "icon": "assets/timechanger/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": ["dev.timechanger.TimeChangerClient"],
