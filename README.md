@@ -46,6 +46,10 @@ All commands are client-side. Changing the time, moon, freeze or weather also tu
 | `/ctime status` | Shows the current settings |
 | `/ctime reset` | Turns the override off and puts the weather back to the server's |
 
+## Download
+
+The built mod is in [`releases/`](releases): put `time-changer-1.0.0+26.2.jar` in your `mods` folder together with Fabric API.
+
 ## Building
 
 ```sh
